@@ -85,7 +85,7 @@
  "trades": 6,
  "open": 2,
  "params": {
-  "ema_fast": 9,
+  "ema_fast": 8,
   "ema_slow": 21
  },
  "params_source": "evolve",
@@ -101,11 +101,11 @@
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "sig": 1,
-   "price": 70.49,
+   "sig": 0,
+   "price": null,
    "err": null
   }
  },
  "errors": [],
- "updated": "2026-11-29T12:18:06Z"
+ "updated": "2026-11-29T20:45:22Z"
 }
