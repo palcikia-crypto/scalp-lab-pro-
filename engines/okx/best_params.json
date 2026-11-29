@@ -1,10 +1,10 @@
 {
- "ema_fast": 9,
+ "ema_fast": 8,
  "ema_slow": 21,
- "sl_atr": 1.5,
+ "sl_atr": 2.0,
  "tp_atr": 2.5,
- "is_ret": 0.34,
- "oos_ret": 1.81,
- "trades": 20,
- "updated": "2026-11-28T10:16:47Z"
+ "is_ret": 2.71,
+ "oos_ret": 2.49,
+ "trades": 22,
+ "updated": "2026-11-29T17:44:22Z"
 }
