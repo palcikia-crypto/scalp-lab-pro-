@@ -101,11 +101,11 @@
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "sig": 0,
-   "price": null,
+   "sig": 1,
+   "price": 70.49,
    "err": null
   }
  },
  "errors": [],
- "updated": "2026-11-29T03:19:53Z"
+ "updated": "2026-11-29T12:18:06Z"
 }
