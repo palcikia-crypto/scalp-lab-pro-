@@ -1,6 +1,21 @@
 {
  "history": [
   {
+   "ts": "2026-12-04T16:55:39Z",
+   "best": {
+    "ema_fast": 5,
+    "ema_slow": 13,
+    "sl_atr": 2.0,
+    "tp_atr": 2.5,
+    "is_ret": 0.57,
+    "oos_ret": 5.97,
+    "trades": 23,
+    "updated": "2026-12-04T16:55:39Z"
+   },
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2026-12-04T07:50:26Z",
    "best": null,
    "golden_n": 3,
@@ -374,17 +389,31 @@
    "best": null,
    "golden_n": 3,
    "err": null
-  },
-  {
-   "ts": "2026-11-15T17:02:01Z",
-   "best": null,
-   "golden_n": 3,
-   "err": null
   }
  ],
- "updated": "2026-12-04T07:50:26Z",
- "best_okx": null,
- "candidates": [],
+ "updated": "2026-12-04T16:55:39Z",
+ "best_okx": {
+  "ema_fast": 5,
+  "ema_slow": 13,
+  "sl_atr": 2.0,
+  "tp_atr": 2.5,
+  "is_ret": 0.57,
+  "oos_ret": 5.97,
+  "trades": 23,
+  "updated": "2026-12-04T16:55:39Z"
+ },
+ "candidates": [
+  {
+   "ema_fast": 5,
+   "ema_slow": 13,
+   "sl_atr": 2.0,
+   "tp_atr": 2.5,
+   "is_ret": 0.57,
+   "oos_ret": 5.97,
+   "trades": 23,
+   "updated": "2026-12-04T16:55:39Z"
+  }
+ ],
  "golden": [
   {
    "src": "walk-forward bt",
