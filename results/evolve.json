@@ -1,6 +1,12 @@
 {
  "history": [
   {
+   "ts": "2026-12-04T23:52:34Z",
+   "best": null,
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2026-12-04T16:55:39Z",
    "best": {
     "ema_fast": 5,
@@ -383,37 +389,11 @@
    "best": null,
    "golden_n": 3,
    "err": null
-  },
-  {
-   "ts": "2026-11-15T21:44:20Z",
-   "best": null,
-   "golden_n": 3,
-   "err": null
   }
  ],
- "updated": "2026-12-04T16:55:39Z",
- "best_okx": {
-  "ema_fast": 5,
-  "ema_slow": 13,
-  "sl_atr": 2.0,
-  "tp_atr": 2.5,
-  "is_ret": 0.57,
-  "oos_ret": 5.97,
-  "trades": 23,
-  "updated": "2026-12-04T16:55:39Z"
- },
- "candidates": [
-  {
-   "ema_fast": 5,
-   "ema_slow": 13,
-   "sl_atr": 2.0,
-   "tp_atr": 2.5,
-   "is_ret": 0.57,
-   "oos_ret": 5.97,
-   "trades": 23,
-   "updated": "2026-12-04T16:55:39Z"
-  }
- ],
+ "updated": "2026-12-04T23:52:34Z",
+ "best_okx": null,
+ "candidates": [],
  "golden": [
   {
    "src": "walk-forward bt",
