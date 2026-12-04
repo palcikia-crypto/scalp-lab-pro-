@@ -1,6 +1,12 @@
 {
  "history": [
   {
+   "ts": "2026-12-04T07:50:26Z",
+   "best": null,
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2026-12-03T11:26:17Z",
    "best": null,
    "golden_n": 3,
@@ -374,15 +380,9 @@
    "best": null,
    "golden_n": 3,
    "err": null
-  },
-  {
-   "ts": "2026-11-15T09:15:28Z",
-   "best": null,
-   "golden_n": 3,
-   "err": null
   }
  ],
- "updated": "2026-12-03T11:26:17Z",
+ "updated": "2026-12-04T07:50:26Z",
  "best_okx": null,
  "candidates": [],
  "golden": [
