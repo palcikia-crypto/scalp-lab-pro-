@@ -1,36 +1,21 @@
 {
- "updated": "2026-12-04T15:57:04Z",
+ "updated": "2026-12-04T22:56:29Z",
  "scanned": 200,
  "signals": [
   {
-   "strategy": "fav",
-   "slug": "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111",
-   "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-   "outcome": "Yes",
-   "price": 0.853,
-   "edge": 0.0735,
-   "note": "фаворит 85% до конца 27 дн",
-   "liq": 159053,
-   "v24": 750390,
+   "strategy": "vols",
+   "slug": "will-bitcoin-reach-200000-by-december-31-2026-752-232-389",
+   "question": "Will Bitcoin reach $200,000 by December 31, 2026?",
+   "outcome": "-",
+   "price": 0,
+   "edge": 0,
+   "note": "объём 24ч 13954 против среднего 4257",
+   "liq": 163742,
+   "v24": 13954,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 27.3,
-   "tradeable": true
-  },
-  {
-   "strategy": "fav",
-   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-   "outcome": "No",
-   "price": 0.8875,
-   "edge": 0.0563,
-   "note": "фаворит (No) 89% до конца 27 дн",
-   "liq": 149455,
-   "v24": 173175,
-   "z": 0.0,
-   "end": "2027-01-01",
-   "days_left": 27.3,
-   "tradeable": true
+   "days_left": 27.0,
+   "tradeable": false
   },
   {
    "strategy": "vols",
@@ -39,12 +24,12 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 7475 против среднего 2225",
-   "liq": 163389,
-   "v24": 7475,
+   "note": "объём 24ч 9604 против среднего 2529",
+   "liq": 159032,
+   "v24": 9604,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 27.3,
+   "days_left": 27.0,
    "tradeable": false
   },
   {
@@ -54,12 +39,12 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 48614 против среднего 7867",
-   "liq": 158611,
-   "v24": 48614,
+   "note": "объём 24ч 54567 против среднего 8718",
+   "liq": 150250,
+   "v24": 54567,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 27.3,
+   "days_left": 27.0,
    "tradeable": false
   }
  ]
