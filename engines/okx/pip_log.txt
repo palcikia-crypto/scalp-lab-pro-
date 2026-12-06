@@ -21,7 +21,7 @@ Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_2
 Downloading idna-3.21-py3-none-any.whl (69 kB)
 Using cached urllib3-2.8.0-py3-none-any.whl (135 kB)
 Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 122.3 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 133.3 MB/s  0:00:00
 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
 Using cached numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
 Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
