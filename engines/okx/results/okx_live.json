@@ -105,8 +105,8 @@
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "sig": -1,
-   "price": 1323.78,
+   "sig": 0,
+   "price": null,
    "err": null
   },
   "SOL-USDT-SWAP": {
@@ -116,5 +116,5 @@
   }
  },
  "errors": [],
- "updated": "2026-12-05T23:17:55Z"
+ "updated": "2026-12-06T04:07:15Z"
 }
