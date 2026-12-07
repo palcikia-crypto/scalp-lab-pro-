@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-07T08:56:37Z",
+ "updated": "2026-12-07T22:19:47Z",
  "scanned": 200,
  "signals": [
-  {
-   "strategy": "vols",
-   "slug": "will-bitcoin-reach-1000000-by-december-31-2026-946",
-   "question": "Will Bitcoin reach $1,000,000 by December 31, 2026?",
-   "outcome": "-",
-   "price": 0,
-   "edge": 0,
-   "note": "объём 24ч 23804 против среднего 6114",
-   "liq": 381932,
-   "v24": 23804,
-   "z": 0.0,
-   "end": "2027-01-01",
-   "days_left": 24.6,
-   "tradeable": false
-  },
-  {
-   "strategy": "vols",
-   "slug": "clarity-act-signed-into-law-in-2026",
-   "question": "Clarity Act (H.R.3633) signed into law in 2026?",
-   "outcome": "-",
-   "price": 0,
-   "edge": 0,
-   "note": "объём 24ч 456570 против среднего 83203",
-   "liq": 261688,
-   "v24": 456570,
-   "z": 0.0,
-   "end": "2027-01-01",
-   "days_left": 24.6,
-   "tradeable": false
-  },
   {
    "strategy": "vols",
    "slug": "will-ethereum-reach-10000-by-december-31-2026",
@@ -39,12 +9,12 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 14809 против среднего 4414",
-   "liq": 159986,
-   "v24": 14809,
+   "note": "объём 24ч 17122 против среднего 4908",
+   "liq": 166923,
+   "v24": 17122,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 24.6,
+   "days_left": 24.1,
    "tradeable": false
   }
  ]
