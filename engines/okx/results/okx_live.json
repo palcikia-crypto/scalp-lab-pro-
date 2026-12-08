@@ -1,26 +1,44 @@
 {
  "paper": {
-  "equity": 999.9829375004658,
+  "equity": 1000.0025503607578,
   "start": 1000.0,
   "positions": {
    "BTC-USDT-SWAP": {
     "side": -1,
-    "entry": 61737.5,
-    "sz": 8.098805426199635e-05,
-    "tp": 60428.53571428571,
-    "sl": 62610.142857142855,
-    "opened": "2026-11-20T04:20:55Z"
+    "entry": 47535.3,
+    "sz": 0.00010518498883987268,
+    "tp": 46956.24642857143,
+    "sl": 47998.54285714286,
+    "opened": "2026-12-08T13:06:00Z"
    },
    "ETH-USDT-SWAP": {
     "side": -1,
-    "entry": 1323.78,
-    "sz": 0.0037770626539153033,
-    "tp": 1295.1871428571428,
-    "sl": 1346.6542857142856,
-    "opened": "2026-12-05T23:17:55Z"
+    "entry": 1446.89,
+    "sz": 0.003455687716412443,
+    "tp": 1428.3346428571429,
+    "sl": 1461.7342857142858,
+    "opened": "2026-12-08T13:06:00Z"
    }
   },
   "trades": [
+   {
+    "ts": "2026-12-08T13:06:00Z",
+    "inst": "ETH-USDT-SWAP",
+    "side": "short",
+    "entry": 1323.78,
+    "exit": 1346.654286,
+    "pnl": -0.0864,
+    "reason": "sl"
+   },
+   {
+    "ts": "2026-12-08T13:06:00Z",
+    "inst": "BTC-USDT-SWAP",
+    "side": "short",
+    "entry": 61737.5,
+    "exit": 60428.535714,
+    "pnl": 0.106,
+    "reason": "tp"
+   },
    {
     "ts": "2026-12-05T23:17:55Z",
     "inst": "ETH-USDT-SWAP",
@@ -88,10 +106,10 @@
  },
  "mode": "paper",
  "demo": null,
- "equity": 999.98,
+ "equity": 1000.0,
  "start_equity": 1000.0,
- "pnl_pct": -0.002,
- "trades": 7,
+ "pnl_pct": 0.0,
+ "trades": 9,
  "open": 2,
  "params": {
   "ema_fast": 5,
@@ -100,21 +118,21 @@
  "params_source": "evolve",
  "signals": {
   "BTC-USDT-SWAP": {
-   "sig": 0,
-   "price": null,
+   "sig": -1,
+   "price": 47535.3,
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "sig": 0,
-   "price": null,
+   "sig": -1,
+   "price": 1446.89,
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "sig": 0,
-   "price": null,
+   "sig": -1,
+   "price": 59.86,
    "err": null
   }
  },
  "errors": [],
- "updated": "2026-12-08T02:03:46Z"
+ "updated": "2026-12-08T13:06:00Z"
 }
