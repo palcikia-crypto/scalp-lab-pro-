@@ -3871,17 +3871,6 @@
   "outcome": 0,
   "src": "hist"
  },
- "btc-updown-15m-1794197700": {
-  "series": "btc-up-or-down-15m",
-  "tag": "sht15",
-  "sym": "BTCUSDT",
-  "win_s": 900,
-  "start": 1794197700,
-  "end": 1794198600,
-  "snaps": [],
-  "outcome": 0,
-  "src": "hist"
- },
  "eth-updown-5m-1794335100": {
   "series": "eth-up-or-down-5m",
   "tag": "sht5",
@@ -7750,17 +7739,6 @@
   "win_s": 900,
   "start": 1794198600,
   "end": 1794199500,
-  "snaps": [],
-  "outcome": 0,
-  "src": "hist"
- },
- "eth-updown-15m-1794197700": {
-  "series": "eth-up-or-down-15m",
-  "tag": "sht15",
-  "sym": "ETHUSDT",
-  "win_s": 900,
-  "start": 1794197700,
-  "end": 1794198600,
   "snaps": [],
   "outcome": 0,
   "src": "hist"
