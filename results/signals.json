@@ -1,35 +1,20 @@
 {
- "updated": "2026-12-09T04:20:22Z",
+ "updated": "2026-12-09T18:01:46Z",
  "scanned": 200,
  "signals": [
   {
    "strategy": "vols",
-   "slug": "bitcoin-cryptography-broken-by-december-31-2027",
-   "question": "Will Bitcoin's cryptography be broken by December 31, 2027?",
+   "slug": "will-bitcoin-reach-500000-by-december-31-2026-864",
+   "question": "Will Bitcoin reach $500,000 by December 31, 2026?",
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 2884 против среднего 645",
-   "liq": 246364,
-   "v24": 2884,
+   "note": "объём 24ч 11556 против среднего 3608",
+   "liq": 252275,
+   "v24": 11556,
    "z": 0.0,
-   "end": "2028-01-01",
-   "days_left": 387.8,
-   "tradeable": false
-  },
-  {
-   "strategy": "vols",
-   "slug": "bitcoin-cryptography-broken-by-december-31-2028",
-   "question": "Will Bitcoin's cryptography be broken by December 31, 2028?",
-   "outcome": "-",
-   "price": 0,
-   "edge": 0,
-   "note": "объём 24ч 25321 против среднего 4173",
-   "liq": 228837,
-   "v24": 25321,
-   "z": 0.0,
-   "end": "2029-01-01",
-   "days_left": 753.8,
+   "end": "2027-01-01",
+   "days_left": 22.2,
    "tradeable": false
   }
  ]
