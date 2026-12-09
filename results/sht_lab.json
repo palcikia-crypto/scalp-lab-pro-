@@ -3244,39 +3244,6 @@
   "outcome": 1,
   "src": "hist"
  },
- "btc-updown-15m-1794249000": {
-  "series": "btc-up-or-down-15m",
-  "tag": "sht15",
-  "sym": "BTCUSDT",
-  "win_s": 900,
-  "start": 1794249000,
-  "end": 1794249900,
-  "snaps": [],
-  "outcome": 1,
-  "src": "hist"
- },
- "btc-updown-15m-1794248100": {
-  "series": "btc-up-or-down-15m",
-  "tag": "sht15",
-  "sym": "BTCUSDT",
-  "win_s": 900,
-  "start": 1794248100,
-  "end": 1794249000,
-  "snaps": [],
-  "outcome": 0,
-  "src": "hist"
- },
- "btc-updown-15m-1794247200": {
-  "series": "btc-up-or-down-15m",
-  "tag": "sht15",
-  "sym": "BTCUSDT",
-  "win_s": 900,
-  "start": 1794247200,
-  "end": 1794248100,
-  "snaps": [],
-  "outcome": 1,
-  "src": "hist"
- },
  "eth-updown-5m-1794335100": {
   "series": "eth-up-or-down-5m",
   "tag": "sht5",
@@ -6518,39 +6485,6 @@
   "win_s": 900,
   "start": 1794249900,
   "end": 1794250800,
-  "snaps": [],
-  "outcome": 1,
-  "src": "hist"
- },
- "eth-updown-15m-1794249000": {
-  "series": "eth-up-or-down-15m",
-  "tag": "sht15",
-  "sym": "ETHUSDT",
-  "win_s": 900,
-  "start": 1794249000,
-  "end": 1794249900,
-  "snaps": [],
-  "outcome": 1,
-  "src": "hist"
- },
- "eth-updown-15m-1794248100": {
-  "series": "eth-up-or-down-15m",
-  "tag": "sht15",
-  "sym": "ETHUSDT",
-  "win_s": 900,
-  "start": 1794248100,
-  "end": 1794249000,
-  "snaps": [],
-  "outcome": 0,
-  "src": "hist"
- },
- "eth-updown-15m-1794247200": {
-  "series": "eth-up-or-down-15m",
-  "tag": "sht15",
-  "sym": "ETHUSDT",
-  "win_s": 900,
-  "start": 1794247200,
-  "end": 1794248100,
   "snaps": [],
   "outcome": 1,
   "src": "hist"
