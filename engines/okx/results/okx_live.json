@@ -118,21 +118,21 @@
  "params_source": "evolve",
  "signals": {
   "BTC-USDT-SWAP": {
-   "sig": -1,
-   "price": 47535.3,
+   "sig": 0,
+   "price": null,
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "sig": -1,
-   "price": 1446.89,
+   "sig": 0,
+   "price": null,
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "sig": -1,
-   "price": 59.86,
+   "sig": 0,
+   "price": null,
    "err": null
   }
  },
  "errors": [],
- "updated": "2026-12-08T13:06:00Z"
+ "updated": "2026-12-09T00:02:06Z"
 }
