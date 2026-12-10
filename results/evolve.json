@@ -1,6 +1,12 @@
 {
  "history": [
   {
+   "ts": "2026-12-10T06:48:42Z",
+   "best": null,
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2026-12-09T16:27:23Z",
    "best": {
     "ema_fast": 5,
@@ -401,82 +407,11 @@
    "best": null,
    "golden_n": 3,
    "err": null
-  },
-  {
-   "ts": "2026-11-20T03:05:39Z",
-   "best": null,
-   "golden_n": 3,
-   "err": null
   }
  ],
- "updated": "2026-12-09T16:27:23Z",
- "best_okx": {
-  "ema_fast": 5,
-  "ema_slow": 13,
-  "sl_atr": 2.0,
-  "tp_atr": 2.0,
-  "is_ret": 5.34,
-  "oos_ret": 4.57,
-  "trades": 23,
-  "updated": "2026-12-09T16:27:23Z"
- },
- "candidates": [
-  {
-   "ema_fast": 5,
-   "ema_slow": 13,
-   "sl_atr": 1.0,
-   "tp_atr": 2.0,
-   "is_ret": 4.85,
-   "oos_ret": 2.66,
-   "trades": 28
-  },
-  {
-   "ema_fast": 5,
-   "ema_slow": 13,
-   "sl_atr": 1.0,
-   "tp_atr": 2.5,
-   "is_ret": 3.84,
-   "oos_ret": 0.87,
-   "trades": 26
-  },
-  {
-   "ema_fast": 5,
-   "ema_slow": 13,
-   "sl_atr": 1.0,
-   "tp_atr": 3.0,
-   "is_ret": 1.11,
-   "oos_ret": 2.31,
-   "trades": 25
-  },
-  {
-   "ema_fast": 5,
-   "ema_slow": 13,
-   "sl_atr": 1.5,
-   "tp_atr": 2.0,
-   "is_ret": 3.97,
-   "oos_ret": 3.56,
-   "trades": 26
-  },
-  {
-   "ema_fast": 5,
-   "ema_slow": 13,
-   "sl_atr": 1.5,
-   "tp_atr": 2.5,
-   "is_ret": 2.4,
-   "oos_ret": 1.64,
-   "trades": 24
-  },
-  {
-   "ema_fast": 5,
-   "ema_slow": 13,
-   "sl_atr": 2.0,
-   "tp_atr": 2.0,
-   "is_ret": 5.34,
-   "oos_ret": 4.57,
-   "trades": 23,
-   "updated": "2026-12-09T16:27:23Z"
-  }
- ],
+ "updated": "2026-12-10T06:48:42Z",
+ "best_okx": null,
+ "candidates": [],
  "golden": [
   {
    "src": "walk-forward bt",
