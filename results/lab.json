@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-09T18:51:58Z",
+ "updated": "2026-12-10T08:14:20Z",
  "status": "ready",
  "status_note": "База достаточна. Подтверждённых OOS закономерностей: 0 из 8 гипотез.",
  "settled_this_run": 0,
  "backfilled": 0,
- "base_up_rate": 0.472,
+ "base_up_rate": 0.473,
  "data": {
-  "windows": 2712,
-  "settled": 2712,
+  "windows": 2378,
+  "settled": 2378,
   "snaps": 1796,
-  "span_h": 79.8,
-  "hist": 1344
+  "span_h": 66.5,
+  "hist": 1010
  },
  "model": {
   "n": 25,
@@ -197,112 +197,112 @@
   {
    "tag": "sht15",
    "k": 1,
-   "n_up": 290,
-   "p_after_up": 0.614,
-   "n_dn": 349,
-   "p_after_dn": 0.318
+   "n_up": 240,
+   "p_after_up": 0.608,
+   "n_dn": 293,
+   "p_after_dn": 0.321
   },
   {
    "tag": "sht15",
    "k": 2,
-   "n_up": 178,
-   "p_after_up": 0.511,
-   "n_dn": 237,
-   "p_after_dn": 0.38
+   "n_up": 146,
+   "p_after_up": 0.521,
+   "n_dn": 198,
+   "p_after_dn": 0.369
   },
   {
    "tag": "sht15",
    "k": 3,
-   "n_up": 91,
-   "p_after_up": 0.571,
-   "n_dn": 147,
-   "p_after_dn": 0.313
+   "n_up": 76,
+   "p_after_up": 0.579,
+   "n_dn": 125,
+   "p_after_dn": 0.296
   },
   {
    "tag": "sht5",
    "k": 1,
-   "n_up": 989,
-   "p_after_up": 0.736,
-   "n_dn": 1082,
+   "n_up": 884,
+   "p_after_up": 0.738,
+   "n_dn": 959,
    "p_after_dn": 0.242
   },
   {
    "tag": "sht5",
    "k": 2,
-   "n_up": 728,
-   "p_after_up": 0.734,
-   "n_dn": 820,
-   "p_after_dn": 0.257
+   "n_up": 652,
+   "p_after_up": 0.729,
+   "n_dn": 727,
+   "p_after_dn": 0.259
   },
   {
    "tag": "sht5",
    "k": 3,
-   "n_up": 534,
-   "p_after_up": 0.678,
-   "n_dn": 609,
-   "p_after_dn": 0.309
+   "n_up": 475,
+   "p_after_up": 0.674,
+   "n_dn": 539,
+   "p_after_dn": 0.312
   }
  ],
  "hours": [
   {
    "hour": 0,
-   "n": 104,
-   "up_rate": 0.462,
+   "n": 96,
+   "up_rate": 0.479,
    "flag": false
   },
   {
    "hour": 1,
-   "n": 110,
-   "up_rate": 0.427,
+   "n": 96,
+   "up_rate": 0.438,
    "flag": false
   },
   {
    "hour": 2,
-   "n": 138,
-   "up_rate": 0.442,
+   "n": 94,
+   "up_rate": 0.489,
    "flag": false
   },
   {
    "hour": 3,
-   "n": 132,
-   "up_rate": 0.477,
+   "n": 88,
+   "up_rate": 0.5,
    "flag": false
   },
   {
    "hour": 4,
-   "n": 132,
-   "up_rate": 0.492,
+   "n": 88,
+   "up_rate": 0.42,
    "flag": false
   },
   {
    "hour": 5,
-   "n": 132,
-   "up_rate": 0.583,
+   "n": 88,
+   "up_rate": 0.602,
    "flag": true
   },
   {
    "hour": 6,
-   "n": 132,
-   "up_rate": 0.364,
-   "flag": true
+   "n": 88,
+   "up_rate": 0.375,
+   "flag": false
   },
   {
    "hour": 7,
-   "n": 117,
-   "up_rate": 0.556,
+   "n": 73,
+   "up_rate": 0.562,
    "flag": false
   },
   {
    "hour": 8,
-   "n": 96,
-   "up_rate": 0.417,
+   "n": 90,
+   "up_rate": 0.433,
    "flag": false
   },
   {
    "hour": 9,
    "n": 96,
    "up_rate": 0.573,
-   "flag": true
+   "flag": false
   },
   {
    "hour": 10,
@@ -354,49 +354,49 @@
   },
   {
    "hour": 18,
-   "n": 98,
-   "up_rate": 0.49,
+   "n": 96,
+   "up_rate": 0.479,
    "flag": false
   },
   {
    "hour": 19,
-   "n": 104,
-   "up_rate": 0.413,
+   "n": 96,
+   "up_rate": 0.427,
    "flag": false
   },
   {
    "hour": 20,
-   "n": 104,
-   "up_rate": 0.596,
+   "n": 96,
+   "up_rate": 0.604,
    "flag": true
   },
   {
    "hour": 21,
-   "n": 104,
-   "up_rate": 0.452,
+   "n": 96,
+   "up_rate": 0.448,
    "flag": false
   },
   {
    "hour": 22,
-   "n": 104,
-   "up_rate": 0.385,
-   "flag": false
+   "n": 96,
+   "up_rate": 0.354,
+   "flag": true
   },
   {
    "hour": 23,
-   "n": 104,
-   "up_rate": 0.519,
+   "n": 96,
+   "up_rate": 0.521,
    "flag": false
   }
  ],
  "streak_edge": {
   "probs": {
-   "after_up": 0.476,
-   "after_down": 0.484
+   "after_up": 0.469,
+   "after_down": 0.491
   },
   "n_est": {
-   "up": 926,
-   "down": 967
+   "up": 812,
+   "down": 847
   },
   "oos": {
    "n": 0,
@@ -468,19 +468,19 @@
   },
   {
    "name": "Время суток не влияет на исход Up/Down",
-   "note": "уклонения >= 10пп от базы при n >= 50 в часе: 5:00 UTC, 6:00 UTC, 9:00 UTC",
+   "note": "уклонения >= 10пп от базы при n >= 50 в часе: 5:00 UTC, 17:00 UTC, 20:00 UTC",
    "is_n": 24,
-   "is_v": "уклонений: 5",
+   "is_v": "уклонений: 4",
    "oos_n": 24,
-   "oos_v": "уклонений: 5",
+   "oos_v": "уклонений: 4",
    "ok": false,
    "status": "✨ паттерн: время суток влияет"
   },
   {
    "name": "Стрик-эдж: рынок недооценивает моментум",
-   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.476, P(Up|после Down)=0.484",
-   "is_n": 1893,
-   "is_v": "P(up|up)=0.476",
+   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.469, P(Up|после Down)=0.491",
+   "is_n": 1659,
+   "is_v": "P(up|up)=0.469",
    "oos_n": 0,
    "oos_v": null,
    "ok": false,
