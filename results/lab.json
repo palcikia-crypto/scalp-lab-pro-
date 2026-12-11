@@ -1,78 +1,78 @@
 {
- "updated": "2026-12-11T01:58:11Z",
+ "updated": "2026-12-11T18:01:38Z",
  "status": "ready",
  "status_note": "База достаточна. Подтверждённых OOS закономерностей: 0 из 8 гипотез.",
  "settled_this_run": 0,
  "backfilled": 0,
- "base_up_rate": 0.465,
+ "base_up_rate": 0.448,
  "data": {
-  "windows": 1597,
-  "settled": 1597,
-  "snaps": 1639,
-  "span_h": 48.8,
-  "hist": 386
+  "windows": 888,
+  "settled": 888,
+  "snaps": 1014,
+  "span_h": 32.5,
+  "hist": 126
  },
  "model": {
-  "n": 20,
+  "n": 9,
   "is": {
-   "n": 15,
-   "brier": 0.1608,
+   "n": 9,
+   "brier": 0.1211,
    "acc": 66.7
   },
   "oos": {
-   "n": 5,
-   "brier": 0.0006,
-   "acc": 100.0
+   "n": 0,
+   "brier": null,
+   "acc": null
   },
   "mkt_cmp": {
-   "is": "мод 0.1608 / рынок 0.1572",
-   "oos": "мод 0.0006 / рынок 0.0038"
+   "is": "мод 0.1211 / рынок 0.1462",
+   "oos": null
   },
   "mkt_brier": {
-   "is": 0.1572,
-   "oos": 0.0038
+   "is": 0.1462,
+   "oos": null
   },
   "blend": {
-   "is": 0.157,
-   "oos": 0.0017
+   "is": 0.1322,
+   "oos": null
   },
   "per_tag": {
    "sht15": {
-    "n": 8,
-    "brier": 0.1274,
-    "acc": 75.0
+    "n": 4,
+    "brier": 0.1927,
+    "acc": 50.0
    },
    "sht5": {
-    "n": 12,
-    "brier": 0.1163,
-    "acc": 75.0
+    "n": 5,
+    "brier": 0.0639,
+    "acc": 80.0
    }
   }
  },
  "rule": {
   "is": {
-   "n": 4,
-   "winrate": 50.0,
-   "pnl_r": 3.15,
-   "ev": 0.788
+   "n": 3,
+   "winrate": 100.0,
+   "pnl_r": 5.3,
+   "ev": 1.767
   },
   "oos": {
-   "n": 1,
-   "winrate": 100.0,
-   "pnl_r": 0.15,
-   "ev": 0.149
+   "n": 0,
+   "winrate": null,
+   "pnl_r": null,
+   "ev": null
   },
   "total": {
-   "n": 5,
-   "winrate": 60.0,
-   "pnl_r": 3.3,
-   "ev": 0.66
+   "n": 3,
+   "winrate": 100.0,
+   "pnl_r": 5.3,
+   "ev": 1.767
   },
   "sample": [
    {
     "t": 1794484412,
     "tag": "sht15",
-    "part": "oos",
+    "part": "is",
     "win": 1,
     "pnl": 0.149,
     "px": 0.865
@@ -92,22 +92,6 @@
     "win": 1,
     "pnl": 2.704,
     "px": 0.265
-   },
-   {
-    "t": 1794387332,
-    "tag": "sht15",
-    "part": "is",
-    "win": 0,
-    "pnl": -1.0,
-    "px": 0.115
-   },
-   {
-    "t": 1794387332,
-    "tag": "sht15",
-    "part": "is",
-    "win": 0,
-    "pnl": -1.0,
-    "px": 0.305
    }
   ]
  },
@@ -115,8 +99,8 @@
   {
    "lo": 0.0,
    "hi": 0.05,
-   "n": 16,
-   "mkt": 0.009,
+   "n": 7,
+   "mkt": 0.008,
    "real": 0.0,
    "is_real": null,
    "oos_real": null,
@@ -125,39 +109,9 @@
   {
    "lo": 0.1,
    "hi": 0.15,
-   "n": 3,
-   "mkt": 0.13,
-   "real": 0.0,
-   "is_real": null,
-   "oos_real": null,
-   "flag": false
-  },
-  {
-   "lo": 0.3,
-   "hi": 0.35,
    "n": 1,
-   "mkt": 0.305,
+   "mkt": 0.135,
    "real": 0.0,
-   "is_real": null,
-   "oos_real": null,
-   "flag": false
-  },
-  {
-   "lo": 0.4,
-   "hi": 0.45,
-   "n": 1,
-   "mkt": 0.445,
-   "real": 0.0,
-   "is_real": null,
-   "oos_real": null,
-   "flag": false
-  },
-  {
-   "lo": 0.45,
-   "hi": 0.5,
-   "n": 4,
-   "mkt": 0.482,
-   "real": 0.25,
    "is_real": null,
    "oos_real": null,
    "flag": false
@@ -165,9 +119,9 @@
   {
    "lo": 0.5,
    "hi": 0.55,
-   "n": 8,
-   "mkt": 0.508,
-   "real": 0.875,
+   "n": 5,
+   "mkt": 0.51,
+   "real": 1.0,
    "is_real": null,
    "oos_real": null,
    "flag": false
@@ -197,50 +151,50 @@
   {
    "tag": "sht15",
    "k": 1,
-   "n_up": 173,
-   "p_after_up": 0.59,
-   "n_dn": 218,
-   "p_after_dn": 0.326
+   "n_up": 110,
+   "p_after_up": 0.6,
+   "n_dn": 151,
+   "p_after_dn": 0.291
   },
   {
    "tag": "sht15",
    "k": 2,
-   "n_up": 102,
-   "p_after_up": 0.471,
-   "n_dn": 146,
-   "p_after_dn": 0.37
+   "n_up": 66,
+   "p_after_up": 0.47,
+   "n_dn": 106,
+   "p_after_dn": 0.33
   },
   {
    "tag": "sht15",
    "k": 3,
-   "n_up": 48,
-   "p_after_up": 0.542,
-   "n_dn": 92,
-   "p_after_dn": 0.283
+   "n_up": 31,
+   "p_after_up": 0.548,
+   "n_dn": 71,
+   "p_after_dn": 0.268
   },
   {
    "tag": "sht5",
    "k": 1,
-   "n_up": 568,
-   "p_after_up": 0.738,
-   "n_dn": 636,
-   "p_after_dn": 0.236
+   "n_up": 287,
+   "p_after_up": 0.728,
+   "n_dn": 338,
+   "p_after_dn": 0.234
   },
   {
    "tag": "sht5",
    "k": 2,
-   "n_up": 419,
-   "p_after_up": 0.728,
-   "n_dn": 486,
-   "p_after_dn": 0.259
+   "n_up": 209,
+   "p_after_up": 0.713,
+   "n_dn": 259,
+   "p_after_dn": 0.266
   },
   {
    "tag": "sht5",
    "k": 3,
-   "n_up": 305,
-   "p_after_up": 0.669,
-   "n_dn": 360,
-   "p_after_dn": 0.314
+   "n_up": 149,
+   "p_after_up": 0.644,
+   "n_dn": 190,
+   "p_after_dn": 0.316
   }
  ],
  "hours": [
@@ -248,108 +202,18 @@
    "hour": 0,
    "n": 52,
    "up_rate": 0.558,
-   "flag": false
+   "flag": true
   },
   {
    "hour": 1,
-   "n": 57,
-   "up_rate": 0.333,
-   "flag": true
+   "n": 52,
+   "up_rate": 0.365,
+   "flag": false
   },
   {
    "hour": 2,
-   "n": 94,
-   "up_rate": 0.489,
-   "flag": false
-  },
-  {
-   "hour": 3,
-   "n": 88,
-   "up_rate": 0.5,
-   "flag": false
-  },
-  {
-   "hour": 4,
-   "n": 88,
-   "up_rate": 0.42,
-   "flag": false
-  },
-  {
-   "hour": 5,
-   "n": 88,
-   "up_rate": 0.602,
-   "flag": true
-  },
-  {
-   "hour": 6,
-   "n": 88,
-   "up_rate": 0.375,
-   "flag": false
-  },
-  {
-   "hour": 7,
-   "n": 73,
-   "up_rate": 0.562,
-   "flag": false
-  },
-  {
-   "hour": 8,
-   "n": 52,
-   "up_rate": 0.346,
-   "flag": true
-  },
-  {
-   "hour": 9,
-   "n": 52,
-   "up_rate": 0.635,
-   "flag": true
-  },
-  {
-   "hour": 10,
-   "n": 52,
-   "up_rate": 0.538,
-   "flag": false
-  },
-  {
-   "hour": 11,
-   "n": 58,
-   "up_rate": 0.397,
-   "flag": false
-  },
-  {
-   "hour": 12,
-   "n": 88,
-   "up_rate": 0.409,
-   "flag": false
-  },
-  {
-   "hour": 13,
-   "n": 88,
-   "up_rate": 0.511,
-   "flag": false
-  },
-  {
-   "hour": 14,
-   "n": 88,
-   "up_rate": 0.375,
-   "flag": false
-  },
-  {
-   "hour": 15,
-   "n": 75,
-   "up_rate": 0.48,
-   "flag": false
-  },
-  {
-   "hour": 16,
-   "n": 52,
-   "up_rate": 0.538,
-   "flag": false
-  },
-  {
-   "hour": 17,
-   "n": 52,
-   "up_rate": 0.538,
+   "n": 50,
+   "up_rate": 0.46,
    "flag": false
   },
   {
@@ -391,12 +255,12 @@
  ],
  "streak_edge": {
   "probs": {
-   "after_up": 0.479,
-   "after_down": 0.466
+   "after_up": 0.474,
+   "after_down": 0.471
   },
   "n_est": {
-   "up": 532,
-   "down": 580
+   "up": 291,
+   "down": 325
   },
   "oos": {
    "n": 0,
@@ -409,37 +273,37 @@
   {
    "name": "Модель точнее монетки",
    "note": "Brier < 0.25 на обеих половинах",
-   "is_n": 15,
-   "is_v": 0.1608,
-   "oos_n": 5,
-   "oos_v": 0.0006,
+   "is_n": 9,
+   "is_v": 0.1211,
+   "oos_n": 0,
+   "oos_v": null,
    "ok": false,
    "status": "⏳ копим данные"
   },
   {
    "name": "Модель конкурирует с рынком",
    "note": "Brier модель vs рынок (тот же снимок)",
-   "is_n": 15,
-   "is_v": "мод 0.1608 / рынок 0.1572",
-   "oos_n": 5,
-   "oos_v": "мод 0.0006 / рынок 0.0038",
+   "is_n": 9,
+   "is_v": "мод 0.1211 / рынок 0.1462",
+   "oos_n": 0,
+   "oos_v": null,
    "ok": false,
    "status": "⏳ копим данные"
   },
   {
    "name": "Правило «эдж ≥ 5%» с положительным EV",
    "note": "бэктест по снимкам, 1 сделка на окно",
-   "is_n": 4,
-   "is_v": "EV 0.788 R",
-   "oos_n": 1,
-   "oos_v": "EV 0.149 R",
+   "is_n": 3,
+   "is_v": "EV 1.767 R",
+   "oos_n": 0,
+   "oos_v": null,
    "ok": false,
    "status": "⏳ копим данные"
   },
   {
    "name": "Есть бин рынка с системной ошибкой",
    "note": "сдвиг >= 5пп на IS и OOS",
-   "is_n": 8,
+   "is_n": 5,
    "is_v": "флагов: 0",
    "oos_n": 0,
    "oos_v": "бинов с флагом: 0",
@@ -459,28 +323,28 @@
   {
    "name": "Смесь 50/50 модели и рынка бьёт обоих",
    "note": "Brier смеси < min(модель, рынок) на обеих половинах",
-   "is_n": 15,
-   "is_v": 0.157,
-   "oos_n": 5,
-   "oos_v": 0.0017,
+   "is_n": 9,
+   "is_v": 0.1322,
+   "oos_n": 0,
+   "oos_v": null,
    "ok": false,
    "status": "⏳ копим данные"
   },
   {
    "name": "Время суток не влияет на исход Up/Down",
-   "note": "уклонения >= 10пп от базы при n >= 50 в часе: 1:00 UTC, 5:00 UTC, 8:00 UTC",
-   "is_n": 24,
-   "is_v": "уклонений: 5",
-   "oos_n": 24,
-   "oos_v": "уклонений: 5",
+   "note": "уклонения >= 10пп от базы при n >= 50 в часе: 0:00 UTC, 22:00 UTC",
+   "is_n": 9,
+   "is_v": "уклонений: 2",
+   "oos_n": 9,
+   "oos_v": "уклонений: 2",
    "ok": false,
    "status": "✨ паттерн: время суток влияет"
   },
   {
    "name": "Стрик-эдж: рынок недооценивает моментум",
-   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.479, P(Up|после Down)=0.466",
-   "is_n": 1112,
-   "is_v": "P(up|up)=0.479",
+   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.474, P(Up|после Down)=0.471",
+   "is_n": 616,
+   "is_v": "P(up|up)=0.474",
    "oos_n": 0,
    "oos_v": null,
    "ok": false,
