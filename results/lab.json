@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-12T09:27:11Z",
- "status": "ready",
- "status_note": "База достаточна. Подтверждённых OOS закономерностей: 0 из 8 гипотез.",
+ "updated": "2026-12-13T01:32:14Z",
+ "status": "collecting",
+ "status_note": "Размечено 10 окон из 10 в базе. Надёжные выводы с ~200 размеченных окон (сейчас 5% пути). Правила зафиксированы заранее - подгонки нет.",
  "settled_this_run": 0,
  "backfilled": 0,
- "base_up_rate": 0.412,
+ "base_up_rate": 0.3,
  "data": {
-  "windows": 277,
-  "settled": 277,
-  "snaps": 369,
-  "span_h": 17.2,
+  "windows": 10,
+  "settled": 10,
+  "snaps": 10,
+  "span_h": 1.0,
   "hist": 0
  },
  "model": {
-  "n": 5,
+  "n": 0,
   "is": {
-   "n": 5,
-   "brier": 0.0006,
-   "acc": 100.0
+   "n": 0,
+   "brier": null,
+   "acc": null
   },
   "oos": {
    "n": 0,
@@ -25,36 +25,25 @@
    "acc": null
   },
   "mkt_cmp": {
-   "is": "мод 0.0006 / рынок 0.0038",
+   "is": null,
    "oos": null
   },
   "mkt_brier": {
-   "is": 0.0038,
+   "is": null,
    "oos": null
   },
   "blend": {
-   "is": 0.0017,
+   "is": null,
    "oos": null
   },
-  "per_tag": {
-   "sht15": {
-    "n": 2,
-    "brier": 0.0008,
-    "acc": 100.0
-   },
-   "sht5": {
-    "n": 3,
-    "brier": 0.0004,
-    "acc": 100.0
-   }
-  }
+  "per_tag": {}
  },
  "rule": {
   "is": {
-   "n": 1,
-   "winrate": 100.0,
-   "pnl_r": 0.15,
-   "ev": 0.149
+   "n": 0,
+   "winrate": null,
+   "pnl_r": null,
+   "ev": null
   },
   "oos": {
    "n": 0,
@@ -63,103 +52,24 @@
    "ev": null
   },
   "total": {
-   "n": 1,
-   "winrate": 100.0,
-   "pnl_r": 0.15,
-   "ev": 0.149
+   "n": 0,
+   "winrate": null,
+   "pnl_r": null,
+   "ev": null
   },
-  "sample": [
-   {
-    "t": 1794484412,
-    "tag": "sht15",
-    "part": "is",
-    "win": 1,
-    "pnl": 0.149,
-    "px": 0.865
-   }
-  ]
+  "sample": []
  },
- "bins": [
-  {
-   "lo": 0.0,
-   "hi": 0.05,
-   "n": 4,
-   "mkt": 0.012,
-   "real": 0.0,
-   "is_real": null,
-   "oos_real": null,
-   "flag": false
-  },
-  {
-   "lo": 0.1,
-   "hi": 0.15,
-   "n": 1,
-   "mkt": 0.135,
-   "real": 0.0,
-   "is_real": null,
-   "oos_real": null,
-   "flag": false
-  }
- ],
- "streaks": [
-  {
-   "tag": "sht15",
-   "k": 1,
-   "n_up": 57,
-   "p_after_up": 0.579,
-   "n_dn": 82,
-   "p_after_dn": 0.28
-  },
-  {
-   "tag": "sht15",
-   "k": 2,
-   "n_up": 33,
-   "p_after_up": 0.455,
-   "n_dn": 58,
-   "p_after_dn": 0.345
-  },
-  {
-   "tag": "sht15",
-   "k": 3,
-   "n_up": 15,
-   "p_after_up": null,
-   "n_dn": 38,
-   "p_after_dn": 0.263
-  },
-  {
-   "tag": "sht5",
-   "k": 1,
-   "n_up": 56,
-   "p_after_up": 0.714,
-   "n_dn": 80,
-   "p_after_dn": 0.212
-  },
-  {
-   "tag": "sht5",
-   "k": 2,
-   "n_up": 40,
-   "p_after_up": 0.65,
-   "n_dn": 63,
-   "p_after_dn": 0.222
-  },
-  {
-   "tag": "sht5",
-   "k": 3,
-   "n_up": 26,
-   "p_after_up": null,
-   "n_dn": 49,
-   "p_after_dn": 0.286
-  }
- ],
+ "bins": [],
+ "streaks": [],
  "hours": [],
  "streak_edge": {
   "probs": {
-   "after_up": 0.356,
-   "after_down": 0.47
+   "after_up": null,
+   "after_down": null
   },
   "n_est": {
-   "up": 73,
-   "down": 115
+   "up": 2,
+   "down": 3
   },
   "oos": {
    "n": 0,
@@ -172,8 +82,8 @@
   {
    "name": "Модель точнее монетки",
    "note": "Brier < 0.25 на обеих половинах",
-   "is_n": 5,
-   "is_v": 0.0006,
+   "is_n": 0,
+   "is_v": null,
    "oos_n": 0,
    "oos_v": null,
    "ok": false,
@@ -182,8 +92,8 @@
   {
    "name": "Модель конкурирует с рынком",
    "note": "Brier модель vs рынок (тот же снимок)",
-   "is_n": 5,
-   "is_v": "мод 0.0006 / рынок 0.0038",
+   "is_n": 0,
+   "is_v": null,
    "oos_n": 0,
    "oos_v": null,
    "ok": false,
@@ -192,8 +102,8 @@
   {
    "name": "Правило «эдж ≥ 5%» с положительным EV",
    "note": "бэктест по снимкам, 1 сделка на окно",
-   "is_n": 1,
-   "is_v": "EV 0.149 R",
+   "is_n": 0,
+   "is_v": null,
    "oos_n": 0,
    "oos_v": null,
    "ok": false,
@@ -202,7 +112,7 @@
   {
    "name": "Есть бин рынка с системной ошибкой",
    "note": "сдвиг >= 5пп на IS и OOS",
-   "is_n": 2,
+   "is_n": 0,
    "is_v": "флагов: 0",
    "oos_n": 0,
    "oos_v": "бинов с флагом: 0",
@@ -212,18 +122,18 @@
   {
    "name": "Стрики не дают эджа (эффективность)",
    "note": "P(Up) после серии k в пределах 50±10%",
-   "is_n": 6,
-   "is_v": "уклонений: 6",
-   "oos_n": 6,
-   "oos_v": "уклонений: 6",
-   "ok": false,
+   "is_n": 0,
+   "is_v": "уклонений: 0",
+   "oos_n": 0,
+   "oos_v": "уклонений: 0",
+   "ok": true,
    "status": "⏳ копим данные"
   },
   {
    "name": "Смесь 50/50 модели и рынка бьёт обоих",
    "note": "Brier смеси < min(модель, рынок) на обеих половинах",
-   "is_n": 5,
-   "is_v": 0.0017,
+   "is_n": 0,
+   "is_v": null,
    "oos_n": 0,
    "oos_v": null,
    "ok": false,
@@ -241,9 +151,9 @@
   },
   {
    "name": "Стрик-эдж: рынок недооценивает моментум",
-   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.356, P(Up|после Down)=0.47",
-   "is_n": 188,
-   "is_v": "P(up|up)=0.356",
+   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=None, P(Up|после Down)=None",
+   "is_n": 5,
+   "is_v": "P(up|up)=None",
    "oos_n": 0,
    "oos_v": null,
    "ok": false,
