@@ -112,8 +112,8 @@
  "trades": 9,
  "open": 2,
  "params": {
-  "ema_fast": 5,
-  "ema_slow": 13
+  "ema_fast": 9,
+  "ema_slow": 21
  },
  "params_source": "evolve",
  "signals": {
@@ -134,5 +134,5 @@
   }
  },
  "errors": [],
- "updated": "2026-12-17T02:16:10Z"
+ "updated": "2026-12-17T08:35:43Z"
 }
