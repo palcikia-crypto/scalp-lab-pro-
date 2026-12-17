@@ -1,1 +1,1 @@
-evolve: best={"ema_fast": 5, "ema_slow": 13, "sl_atr": 1.0, "tp_atr": 2.5, "is_ret": 4.95, "oos_ret": 2.36, "trades": 22, "updated": "2026-12-17T00:53:59Z"} candidates=2 golden=3 err=None
+evolve: best={"ema_fast": 9, "ema_slow": 21, "sl_atr": 1.0, "tp_atr": 3.0, "is_ret": 3.73, "oos_ret": 4.14, "trades": 23, "updated": "2026-12-17T07:10:45Z"} candidates=6 golden=3 err=None
