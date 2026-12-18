@@ -1,6 +1,12 @@
 {
  "history": [
   {
+   "ts": "2026-12-18T17:40:19Z",
+   "best": null,
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2026-12-18T11:13:58Z",
    "best": null,
    "golden_n": 3,
@@ -392,24 +398,9 @@
    "best": null,
    "golden_n": 3,
    "err": null
-  },
-  {
-   "ts": "2026-11-26T04:58:14Z",
-   "best": {
-    "ema_fast": 5,
-    "ema_slow": 13,
-    "sl_atr": 1.0,
-    "tp_atr": 3.0,
-    "is_ret": 5.02,
-    "oos_ret": 8.63,
-    "trades": 27,
-    "updated": "2026-11-26T04:58:14Z"
-   },
-   "golden_n": 3,
-   "err": null
   }
  ],
- "updated": "2026-12-18T11:13:58Z",
+ "updated": "2026-12-18T17:40:19Z",
  "best_okx": null,
  "candidates": [],
  "golden": [
