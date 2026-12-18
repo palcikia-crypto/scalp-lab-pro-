@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:25:39Z",
+ "updated": "2026-12-18T19:53:46Z",
  "scanned": 200,
  "signals": [
   {
@@ -7,15 +7,45 @@
    "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
    "outcome": "No",
-   "price": 0.889,
-   "edge": 0.0555,
-   "note": "фаворит (No) 89% до конца 13 дн",
-   "liq": 153049,
-   "v24": 109908,
+   "price": 0.9175,
+   "edge": 0.0413,
+   "note": "фаворит (No) 92% до конца 13 дн",
+   "liq": 171144,
+   "v24": 102486,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 13.4,
+   "days_left": 13.2,
    "tradeable": true
+  },
+  {
+   "strategy": "vols",
+   "slug": "will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343",
+   "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
+   "outcome": "-",
+   "price": 0,
+   "edge": 0,
+   "note": "объём 24ч 142390 против среднего 47381",
+   "liq": 204352,
+   "v24": 142390,
+   "z": 0.0,
+   "end": "2027-01-01",
+   "days_left": 13.2,
+   "tradeable": false
+  },
+  {
+   "strategy": "vols",
+   "slug": "will-bitcoin-reach-120000-by-december-31-2026-625-425-562",
+   "question": "Will Bitcoin reach $120,000 by December 31, 2026?",
+   "outcome": "-",
+   "price": 0,
+   "edge": 0,
+   "note": "объём 24ч 48674 против среднего 11238",
+   "liq": 174013,
+   "v24": 48674,
+   "z": 0.0,
+   "end": "2027-01-01",
+   "days_left": 13.2,
+   "tradeable": false
   }
  ]
 }
