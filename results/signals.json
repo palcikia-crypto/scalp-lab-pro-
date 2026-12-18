@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:53:46Z",
+ "updated": "2026-12-18T23:11:30Z",
  "scanned": 200,
  "signals": [
   {
@@ -7,15 +7,30 @@
    "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
    "outcome": "No",
-   "price": 0.9175,
-   "edge": 0.0413,
+   "price": 0.9185,
+   "edge": 0.0408,
    "note": "фаворит (No) 92% до конца 13 дн",
-   "liq": 171144,
-   "v24": 102486,
+   "liq": 159639,
+   "v24": 84593,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 13.2,
+   "days_left": 13.0,
    "tradeable": true
+  },
+  {
+   "strategy": "vols",
+   "slug": "clarity-act-signed-into-law-in-2026",
+   "question": "Clarity Act (H.R.3633) signed into law in 2026?",
+   "outcome": "-",
+   "price": 0,
+   "edge": 0,
+   "note": "объём 24ч 77765 против среднего 25889",
+   "liq": 260234,
+   "v24": 77765,
+   "z": 0.0,
+   "end": "2027-01-01",
+   "days_left": 13.0,
+   "tradeable": false
   },
   {
    "strategy": "vols",
@@ -24,12 +39,12 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 142390 против среднего 47381",
-   "liq": 204352,
-   "v24": 142390,
+   "note": "объём 24ч 137473 против среднего 40486",
+   "liq": 239371,
+   "v24": 137473,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 13.2,
+   "days_left": 13.0,
    "tradeable": false
   },
   {
@@ -39,12 +54,12 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 48674 против среднего 11238",
-   "liq": 174013,
-   "v24": 48674,
+   "note": "объём 24ч 48512 против среднего 11238",
+   "liq": 165299,
+   "v24": 48512,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 13.2,
+   "days_left": 13.0,
    "tradeable": false
   }
  ]
