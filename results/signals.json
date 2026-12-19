@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-19T02:04:20Z",
+ "updated": "2026-12-19T07:44:33Z",
  "scanned": 200,
  "signals": [
-  {
-   "strategy": "fav",
-   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-   "outcome": "No",
-   "price": 0.9405,
-   "edge": 0.0297,
-   "note": "фаворит (No) 94% до конца 13 дн",
-   "liq": 140455,
-   "v24": 93424,
-   "z": 0.0,
-   "end": "2027-01-01",
-   "days_left": 12.9,
-   "tradeable": true
-  },
   {
    "strategy": "vols",
    "slug": "will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343",
@@ -24,12 +9,27 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 128445 против среднего 40314",
-   "liq": 229970,
-   "v24": 128445,
+   "note": "объём 24ч 124844 против среднего 40048",
+   "liq": 224053,
+   "v24": 124844,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 12.9,
+   "days_left": 12.7,
+   "tradeable": false
+  },
+  {
+   "strategy": "vols",
+   "slug": "will-bitcoin-dip-to-5000-by-december-31-2026-jy3n-991-141-345-117-196-482-674-487-176-555",
+   "question": "Will Bitcoin dip to $5,000 by December 31, 2026?",
+   "outcome": "-",
+   "price": 0,
+   "edge": 0,
+   "note": "объём 24ч 83929 против среднего 14493",
+   "liq": 191665,
+   "v24": 83929,
+   "z": 0.0,
+   "end": "2027-01-01",
+   "days_left": 12.7,
    "tradeable": false
   },
   {
@@ -39,27 +39,12 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 48512 против среднего 11238",
-   "liq": 158583,
-   "v24": 48512,
+   "note": "объём 24ч 48618 против среднего 10967",
+   "liq": 162010,
+   "v24": 48618,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 12.9,
-   "tradeable": false
-  },
-  {
-   "strategy": "vols",
-   "slug": "bitcoin-all-time-high-by-december-31-2026",
-   "question": "Bitcoin all time high by December 31, 2026?",
-   "outcome": "-",
-   "price": 0,
-   "edge": 0,
-   "note": "объём 24ч 33289 против среднего 4932",
-   "liq": 143398,
-   "v24": 33289,
-   "z": 0.0,
-   "end": "2027-01-01",
-   "days_left": 12.9,
+   "days_left": 12.7,
    "tradeable": false
   }
  ]
