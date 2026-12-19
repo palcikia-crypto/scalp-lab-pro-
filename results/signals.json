@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:11:30Z",
+ "updated": "2026-12-19T02:04:20Z",
  "scanned": 200,
  "signals": [
   {
@@ -7,30 +7,15 @@
    "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
    "outcome": "No",
-   "price": 0.9185,
-   "edge": 0.0408,
-   "note": "фаворит (No) 92% до конца 13 дн",
-   "liq": 159639,
-   "v24": 84593,
+   "price": 0.9405,
+   "edge": 0.0297,
+   "note": "фаворит (No) 94% до конца 13 дн",
+   "liq": 140455,
+   "v24": 93424,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 13.0,
+   "days_left": 12.9,
    "tradeable": true
-  },
-  {
-   "strategy": "vols",
-   "slug": "clarity-act-signed-into-law-in-2026",
-   "question": "Clarity Act (H.R.3633) signed into law in 2026?",
-   "outcome": "-",
-   "price": 0,
-   "edge": 0,
-   "note": "объём 24ч 77765 против среднего 25889",
-   "liq": 260234,
-   "v24": 77765,
-   "z": 0.0,
-   "end": "2027-01-01",
-   "days_left": 13.0,
-   "tradeable": false
   },
   {
    "strategy": "vols",
@@ -39,12 +24,12 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 137473 против среднего 40486",
-   "liq": 239371,
-   "v24": 137473,
+   "note": "объём 24ч 128445 против среднего 40314",
+   "liq": 229970,
+   "v24": 128445,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 13.0,
+   "days_left": 12.9,
    "tradeable": false
   },
   {
@@ -55,11 +40,26 @@
    "price": 0,
    "edge": 0,
    "note": "объём 24ч 48512 против среднего 11238",
-   "liq": 165299,
+   "liq": 158583,
    "v24": 48512,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 13.0,
+   "days_left": 12.9,
+   "tradeable": false
+  },
+  {
+   "strategy": "vols",
+   "slug": "bitcoin-all-time-high-by-december-31-2026",
+   "question": "Bitcoin all time high by December 31, 2026?",
+   "outcome": "-",
+   "price": 0,
+   "edge": 0,
+   "note": "объём 24ч 33289 против среднего 4932",
+   "liq": 143398,
+   "v24": 33289,
+   "z": 0.0,
+   "end": "2027-01-01",
+   "days_left": 12.9,
    "tradeable": false
   }
  ]

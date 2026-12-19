@@ -7,7 +7,7 @@
    "outcome": "No",
    "strategy": "fav",
    "entry": 0.9355,
-   "last": 0.9755,
+   "last": 0.9805,
    "shares": 65.17,
    "usd": 61.02,
    "opened": "2026-12-16T06:09:32Z",
@@ -568,9 +568,13 @@
   [
    "2026-12-18T23:11:30Z",
    1222.95
+  ],
+  [
+   "2026-12-19T02:04:20Z",
+   1223.27
   ]
  ],
- "runs": 110,
+ "runs": 111,
  "done_keys": {
   "will-bitcoin-dip-to-50k-in-november-2026": "2026-11-24T21:30:15Z",
   "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959": "2026-12-03T10:36:03Z",
@@ -606,15 +610,15 @@
   }
  ],
  "stats": {
-  "equity": 1222.95,
+  "equity": 1223.27,
   "cash": 1159.37,
   "open": 1,
   "trades": 9,
   "wins": 5,
   "winrate": 55.6,
-  "pnl_pct": 22.29,
-  "updated": "2026-12-18T23:11:30Z",
-  "runs": 110,
+  "pnl_pct": 22.33,
+  "updated": "2026-12-19T02:04:20Z",
+  "runs": 111,
   "sht_open": 0,
   "sht_trades": 5,
   "sht_pnl": 255.41
